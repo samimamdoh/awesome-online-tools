@@ -79,6 +79,7 @@
 - **[GIMP](https://www.gimp.org/)** — The open-source, full-featured raster image editor — a free alternative to Photoshop.
 - **[Lucide](https://lucide.dev/)** — A beautiful, consistent, open-source icon toolkit.
 - **[Coolors](https://coolors.co/)** — A super-fast color palette generator; press spacebar for instant combinations.
+- **[Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/)** — Compress image batches by quality or file-size target directly in the browser.
 
 ## QR & Business Cards
 
