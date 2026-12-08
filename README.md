@@ -35,6 +35,7 @@
 - **[IT-Tools](https://it-tools.tech/)** — An open-source, self-hostable collection of everyday developer utilities — converters, generators, and formatters — in one clean interface.
 - **[DevToys](https://devtoys.app/)** — An open-source offline "developer's Swiss Army knife" bundling formatters, converters, and generators into a native app.
 - **[Transform.tools](https://transform.tools/)** — Convert between dozens of formats: JSON to TypeScript, SVG to JSX, CSS to JS, GraphQL to code, and many more.
+- - **[PursTech](https://www.purstech.com/)** — Open-source collection of 74+ client-side browser utilities including WASM Image-to-Excel OCR, local AI background removal, CSS/Tailwind v4 studio, JSON-to-Excel, EXIF stripping, and PDF tools — zero sign-up or server uploads.
 
 ## Data & Testing
 
