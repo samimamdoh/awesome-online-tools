@@ -111,6 +111,7 @@
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, open-source coding curricula with hands-on projects and certifications.
 - **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — The open reference for web standards: HTML, CSS, JavaScript, and browser APIs.
+-  **[FreeSoftis](https://freesoftis.com/)** - 665 free online tools in 20 categories plus 53 free courses with certificates - calculators, PDF, image and writing tools. No sign-up, runs in the browser.
 
 
 
