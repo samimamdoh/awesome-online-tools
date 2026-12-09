@@ -56,6 +56,7 @@
 - **[Slugme.io](https://slugme.io/)** — A focused, client-side URL slug generator with language-aware handling for Arabic, French, Spanish, and English — normalizing accents and diacritics where generic slugifiers break.
 - **[Lighthouse](https://developer.chrome.com/docs/lighthouse/)** — Google's open-source auditor for performance, accessibility, SEO, and best practices.
 - **[Unlighthouse](https://unlighthouse.dev/)** — Open-source tool that runs Lighthouse across every page of a site in one scan.
+- **[Digital Scholar Event Schema Generator](https://digitalscholar.in/event-schema-generator/)** — Build and copy JSON-LD for an in-person event using venue, dates, and optional ticket fields without a sign-up.
 
 ## Time & Date
 
