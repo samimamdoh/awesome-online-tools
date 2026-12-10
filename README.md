@@ -35,6 +35,7 @@
 - **[IT-Tools](https://it-tools.tech/)** — An open-source, self-hostable collection of everyday developer utilities — converters, generators, and formatters — in one clean interface.
 - **[DevToys](https://devtoys.app/)** — An open-source offline "developer's Swiss Army knife" bundling formatters, converters, and generators into a native app.
 - **[Transform.tools](https://transform.tools/)** — Convert between dozens of formats: JSON to TypeScript, SVG to JSX, CSS to JS, GraphQL to code, and many more.
+- **[Toolkit](https://abel0x.github.io/toolkit/)** — An open-source set of developer utilities that run entirely in the browser: JSON and YAML conversion, Base64, hashes, JWTs, regex, cron, and image and PDF tools. Works offline as a PWA, with no accounts or tracking.
 
 ## Data & Testing
 
