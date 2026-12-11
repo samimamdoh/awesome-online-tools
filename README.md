@@ -84,6 +84,7 @@
 
 - **[QrFast.io](https://qrfast.io/)** — A QR code generator covering 18+ content types (URL, WiFi, vCard, WhatsApp, crypto, event) with live preview, full styling and a center logo, plus PNG/SVG/JPEG/WEBP export.
 - **[CarteVisite.io](https://cartevisite.io/)** — A double-sided business card maker that runs in the browser: full typography control, logo import, colorable icons, a built-in QR flow, and print-ready high-resolution export.
+- **[QR Code Shed](https://qrcodeshed.com/barcode-labels/)** — Lay out static QR and barcode labels on A4, Letter or roll stock directly in a browser.
 
 ## Resume & Career
 
