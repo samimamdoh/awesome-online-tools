@@ -90,6 +90,7 @@
 - **[Cviya.com](https://cviya.com/)** — A 100% free, ATS-friendly CV builder with a drag-and-drop editor, live preview, AI-assisted writing, and clean PDF/PNG export — multilingual (EN, FR, ES, AR, DE) with full right-to-left support.
 - **[Reactive Resume](https://rxresu.me/)** — A free, open-source resume builder with dozens of templates and no tracking.
 - **[OpenResume](https://www.open-resume.com/)** — An open-source resume builder and ATS-readiness checker.
+- **[Doc Tool Shed](https://doctoolshed.com/)** — Fill in a resume or cover letter, preview the page and save an editable Word document or PDF without signing up.
 
 ## Arabic & Typography
 
