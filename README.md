@@ -111,6 +111,7 @@
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, open-source coding curricula with hands-on projects and certifications.
 - **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — The open reference for web standards: HTML, CSS, JavaScript, and browser APIs.
+- **[JLPT Read Worksheets](https://jlptread.com/words/worksheet)** — Create printable PDF handwriting sheets for Japanese kana and kanji in the browser.
 
 
 
