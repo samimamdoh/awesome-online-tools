@@ -80,8 +80,9 @@
 - **[Lucide](https://lucide.dev/)** — A beautiful, consistent, open-source icon toolkit.
 - **[Coolors](https://coolors.co/)** — A super-fast color palette generator; press spacebar for instant combinations.
 
-## QR & Business Cards
+- **[Best IG Captions](https://bestigcaptions.com/)** — Free Instagram captions and creator tools, including caption, hashtag and font generators.
 
+## QR & Business Cards
 - **[QrFast.io](https://qrfast.io/)** — A QR code generator covering 18+ content types (URL, WiFi, vCard, WhatsApp, crypto, event) with live preview, full styling and a center logo, plus PNG/SVG/JPEG/WEBP export.
 - **[CarteVisite.io](https://cartevisite.io/)** — A double-sided business card maker that runs in the browser: full typography control, logo import, colorable icons, a built-in QR flow, and print-ready high-resolution export.
 
