@@ -65,6 +65,8 @@
 
 ## Files, PDF & Media
 
+- **[Docfaro ZUGFeRD viewer](https://docfaro.com/zugferd-viewer/)** — Open ZUGFeRD and Factur-X PDFs locally in a browser, view the embedded invoice XML and download it.
+
 - **[split.tools](https://split.tools/)** — Split files locally: slice images into grids, pull pages from PDFs, cut audio on the waveform, and clip video on a timeline — with batch export and nothing uploaded.
 - **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations: merge, split, convert, compress, OCR, and more.
 - **[Squoosh](https://squoosh.app/)** — An open-source image compressor and converter (from the Google Chrome team) with a live before/after comparison.
