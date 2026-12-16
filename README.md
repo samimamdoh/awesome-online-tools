@@ -111,6 +111,7 @@
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, open-source coding curricula with hands-on projects and certifications.
 - **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — The open reference for web standards: HTML, CSS, JavaScript, and browser APIs.
+- **[NOVIP](https://novip.site)** — About 100 free campus tools for PDFs, ID photos, Excel, and grades, processed locally in the browser with no sign-up.
 
 
 
