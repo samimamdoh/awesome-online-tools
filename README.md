@@ -79,6 +79,7 @@
 - **[GIMP](https://www.gimp.org/)** — The open-source, full-featured raster image editor — a free alternative to Photoshop.
 - **[Lucide](https://lucide.dev/)** — A beautiful, consistent, open-source icon toolkit.
 - **[Coolors](https://coolors.co/)** — A super-fast color palette generator; press spacebar for instant combinations.
+- **[SnapShrink Tools](https://snapshrink-tools.pages.dev/)** — 252 free browser-only image tools: compress to a target KB, convert WebP/AVIF/JPEG/PNG, resize and crop, make 300/600 DPI passport photos, and strip EXIF/GPS — nothing is uploaded and no sign-up is needed.
 
 ## QR & Business Cards
 
