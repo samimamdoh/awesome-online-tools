@@ -78,6 +78,7 @@
 - **[tldraw](https://tldraw.com/)** — A fast, collaborative infinite canvas for drawing and diagramming.
 - **[GIMP](https://www.gimp.org/)** — The open-source, full-featured raster image editor — a free alternative to Photoshop.
 - **[Lucide](https://lucide.dev/)** — A beautiful, consistent, open-source icon toolkit.
+- **[DrawMini](https://drawmini.com/app/)** - Free browser drawing app with the Windows 11 Paint layout, no account, works offline after the first load.
 - **[Coolors](https://coolors.co/)** — A super-fast color palette generator; press spacebar for instant combinations.
 
 ## QR & Business Cards
