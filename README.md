@@ -79,6 +79,7 @@
 - **[GIMP](https://www.gimp.org/)** — The open-source, full-featured raster image editor — a free alternative to Photoshop.
 - **[Lucide](https://lucide.dev/)** — A beautiful, consistent, open-source icon toolkit.
 - **[Coolors](https://coolors.co/)** — A super-fast color palette generator; press spacebar for instant combinations.
+- [Refto Explore](https://refto.one/explore) - Free curated gallery of web design and product UI inspiration searchable by visual style, color, and category.
 
 ## QR & Business Cards
 
