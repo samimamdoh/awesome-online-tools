@@ -69,6 +69,7 @@
 - **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations: merge, split, convert, compress, OCR, and more.
 - **[Squoosh](https://squoosh.app/)** — An open-source image compressor and converter (from the Google Chrome team) with a live before/after comparison.
 - **[HandBrake](https://handbrake.fr/)** — An open-source video transcoder for converting almost any format into modern, efficient files.
+- **[PitchShiftLab](https://pitchshiftlab.com/)** — Free browser-local WASM audio pitch (±12 semitones, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) changer powered by Signalsmith Stretch (MIT) with WAV/MP3 export and zero uploads.
 
 ## Images, Icons & Design
 
