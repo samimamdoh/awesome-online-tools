@@ -98,6 +98,7 @@
 - **[Arabizi.io](https://arabizi.io/)** — An online Arabic keyboard with real-time Latin-to-Arabic (Arabizi) transliteration, a full tashkeel row, and one-tap sharing to WhatsApp, Telegram, and X.
 - **[Fontsource](https://fontsource.org/)** — Open-source, self-hostable web fonts you can install straight from npm.
 - **[Google Fonts](https://fonts.google.com/)** — A large library of free, open-source web fonts.
+- **[UltraTextGen](https://ultratextgen.com/)** — Convert Latin letters and digits into copyable Unicode styles for profiles and messages; free with ads and no sign-up.
 
 ## Islamic Tools
 
