@@ -109,6 +109,7 @@
 
 - **[Jami3a.com](https://jami3a.com/)** — An education platform that gives students a single place to explore university programs, departments, and academic resources.
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, open-source coding curricula with hands-on projects and certifications.
+- **[SpinWheelSocial](https://spinwheelsocial.com/)** — Randomly select students or discussion prompts from a shareable classroom wheel.
 - **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — The open reference for web standards: HTML, CSS, JavaScript, and browser APIs.
 
