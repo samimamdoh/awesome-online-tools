@@ -111,6 +111,7 @@
 - **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, open-source coding curricula with hands-on projects and certifications.
 - **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
 - **[MDN Web Docs](https://developer.mozilla.org/)** — The open reference for web standards: HTML, CSS, JavaScript, and browser APIs.
+- **[SkillXM 练学宝](https://skillxm.cn)** — Free Chinese primary-school practice tools (math worksheets, mental arithmetic, calligraphy tracing) that run in the browser with no sign-up for core tools; optional low-cost membership for unlimited exports.
 
 
 
