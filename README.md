@@ -52,6 +52,9 @@
 
 ## URLs, Slugs & SEO
 
+- **[TryToolz Sitemap Checker](https://trytoolz.com/sitemap-checker/)** — Free in-browser XML sitemap validator that flags structural errors and common indexing-signal conflicts; no sign-up.
+
+
 - **[slug.tools](https://slug.tools/)** — A URL and slug toolkit: slug generator, bulk CSV slugifier, UTM campaign builder, URL parser, tracking-parameter cleaner, SERP snippet preview, and URL-safe Base64.
 - **[Slugme.io](https://slugme.io/)** — A focused, client-side URL slug generator with language-aware handling for Arabic, French, Spanish, and English — normalizing accents and diacritics where generic slugifiers break.
 - **[Lighthouse](https://developer.chrome.com/docs/lighthouse/)** — Google's open-source auditor for performance, accessibility, SEO, and best practices.
